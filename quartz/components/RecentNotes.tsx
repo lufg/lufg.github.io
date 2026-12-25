@@ -67,7 +67,7 @@ export default ((userOpts?: Partial<Options>) => {
                       </ul>
                     )}
                   </div>
-                  
+
                   <div class="desc">
                     <h3>
                       <a href={resolveRelative(fileData.slug!, page.slug!)} class="internal">

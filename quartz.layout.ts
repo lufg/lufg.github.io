@@ -20,7 +20,7 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [],
   footer: Component.Footer({
     links: {
-      GitHub: "https://github.com/lufrank",
+      GitHub: "https://github.com/lufg",
       RSS: "/index.xml",
     },
     signature: "勿令仓促的步履踩碎灵性的次序，当于静默中寻觅永恒的度量。",

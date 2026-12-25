@@ -50,7 +50,10 @@ export default (() => {
             )}
             {/* Source Han Sans CN (Noto Sans SC Simplified Chinese) */}
             <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@aspect/adobe-source-han-sans@2.001/css/SourceHanSansCN.css" />
+            <link
+              rel="stylesheet"
+              href="https://cdn.jsdelivr.net/npm/@aspect/adobe-source-han-sans@2.001/css/SourceHanSansCN.css"
+            />
           </>
         )}
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />

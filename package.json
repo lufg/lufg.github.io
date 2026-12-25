@@ -13,12 +13,14 @@
   },
   "scripts": {
     "quartz": "./quartz/bootstrap-cli.mjs",
-    "sync": "./scripts/sync-posts.sh",
+    "sync": "node scripts/sync-posts.mjs",
     "docs": "npx quartz build --serve -d docs",
     "check": "tsc --noEmit && npx prettier . --check",
     "format": "npx prettier . --write",
     "test": "tsx --test",
-    "profile": "0x -D prof ./quartz/bootstrap-cli.mjs build --concurrency=1"
+    "profile": "0x -D prof ./quartz/bootstrap-cli.mjs build --concurrency=1",
+    "check:links": "node scripts/check-links.mjs",
+    "verify": "npm run check && npm test && node quartz/bootstrap-cli.mjs build && npm run check:links"
   },
   "engines": {
     "npm": ">=10.9.2",

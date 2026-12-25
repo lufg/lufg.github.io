@@ -1,3 +1,6 @@
 public
 node_modules
 .quartz-cache
+# Editorial Markdown is checked for links, not reformatted by code style rules.
+content/
+DESIGN_REVIEW.md
